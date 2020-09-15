@@ -4,7 +4,7 @@
 
 ### `Design`
 
-[ChatRooms](ChatApp/ChatRoomList.jpeg)
+[ChatRooms](../blob/master/ChatApp/ChatRoomList.jpeg)
 
 As shown in the above screenshot link, there is a Create Chat Room Button and a Recycler view for the Chat Room List
 
