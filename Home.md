@@ -29,7 +29,9 @@ Clicking on Forgot Password Button, an email is sent to the user for resetting h
 > * If the user forgets his/her password, clicking on the forgot password will help them in resetting the password.
 
 ### `Data Design`
+- For Login, the user requires to enter an email id that should be already registered(signup) with the App and a password. The app is using `Firebase Authentication` for Checking the combination of email id and password.
 
+- For forgot password, App requires an email id from the user. The App is using `Firebase Authentication` under the hood. 
 
 2. ## **Sign Up Screen**
 
@@ -56,6 +58,10 @@ Clicking on the signup button, the system first validates if there are any dupli
 > * Users' information have been stored in RealTime Database.
 
 ### `Data Design`
+- on clicking the signup button app uses `Firebase Authentication` to add a new user with the combination of email-id and password and retrieves `unique id` from it. Now the app gets a bitmap from the user's selected profile image and stores it in `Firebase Storage` with the path as /Image/`unique id`. We choose this formate to name to give each user's profile image a unique and personal name. Afterward, the app retrieves downloadable URL of the stored user profile image, which is then bundled with the user's other information. At last, the app set `unique id` as a key and value as the user's information bundle in the `Firebase Realtime Database`.
+> Note:- user password and image are not stored in the `Firebase Realtime Database`.
+  
+
 
 3. ## **ChatRoomList Screen**
 
