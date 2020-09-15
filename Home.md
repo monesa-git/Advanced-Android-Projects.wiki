@@ -1,6 +1,63 @@
 # **ChatRoom App**
 
-1. ## **ChatRoomList**
+1. ## **Login Screen**
+
+### `Design`
+<img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/ChatApp/Login Screen.jpeg" width="200" height="395"><br>
+[Login Screen](../blob/master/ChatApp/LoginScreen.jpeg)
+
+As shown in the above screenshot, this is the login page where the user can login to his or her chatrooms.
+
+1. Login Button
+
+Clicking on the login button, the system validates the email and the password entered by the user in the edittext is right or wrong. If the validation is failed, an appropriate toast message is displayed to the user indicating that the validation is failed.
+
+2. Sign Up Button
+
+New Users can click on the Signup button to signup for Chatroom app. This Signup button opens a new activity which is explained in the second section.
+
+3. Forgot Password Button
+
+Clicking on Forgot Password Button, an email is sent to the user for resetting his or her password.
+
+### `Implementation`
+
+> * User can login from this screen by clicking on the Login Button.
+> * Appropriate validations have been added for user email and password.
+> * Implemented Authentication using the Firebase email or password authentication.
+> * New users can click on the signup button and add their accounts.
+> * If the user forgets his/her password, clicking on the forgot password will help them in resetting the password.
+
+### `Data Design`
+
+
+2. ## **Sign Up Screen**
+
+### `Design`
+<img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/ChatApp/Sign Up Screen.jpeg" width="200" height="395"><br>
+[Sign Up Screen](../blob/master/ChatApp/SignUpScreen.jpeg)
+
+As shown in the above screenshot, this is the Sign up page where the user can add or create his or her own account.
+
+1. Adding a Profile Picture
+
+Users can add a profile picture to their account either by opening up the camera or from the gallery.
+
+2. Sign Up Button
+
+Clicking on the signup button, the system first validates if there are any duplicate emails. If so then an appropriate toast message is displayed. Validations like passwords and repeat passwords should be the same and no empty information is allowed were also checked.
+
+### `Implementation`
+
+> * User has to enter all the information asked on the screen to create an account.
+> * Appropriate validations have been added for all the fields and password check.
+> * Clicking on cancel will not create any user account.
+> * User can select their profile picture either opening up the camera and clicking the picture or from their gallery.
+> * Users' information have been stored in RealTime Database.
+
+### `Data Design`
+
+3. ## **ChatRoomList Screen**
 
 ### `Design`
 <img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/ChatApp/ChatRoomList.jpeg" width="200" height="395"><br>
@@ -12,7 +69,8 @@ As shown in the above screenshot link, there is a Create Chat Room Button and a 
 
 Create Chat Room Button opens a new activity "Create ChatRoom" as shown in the below screenshot link. Here the user can enter the name of the new chat room and click on create. Once the users click on the create it will validate if the same chatroom is present in the firebase. If the same chat room name present in the firebase then it will throw an alert box asking for the user to change the name and then create it.
 
-[Create New Chat Room](C../blob/master/ChatApp/Create Chat Room.jpeg)
+<img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/ChatApp/Create Chat Room.jpeg" width="200" height="395"><br>
+[Create New Chat Room](C../blob/master/ChatApp/CreateChatRoom.jpeg)
 
 2. Recycler view for ChatRoom List
 
@@ -34,6 +92,7 @@ We have used Google Firestore as our Database. The name of our project in the Fi
 
 Once the user clicks on Create in the Chat Room Create Activity, the Chat Room Name gets saved as a document under the collection ChatRoomList. The below screenshot shows the details of the collection and the documents in the Firebase.
 
+<img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/ChatApp/ChatRoomFirestore.png" width="400" height="395"><br>
 [ChatRoomFirestore](../blob/master/ChatApp/ChatRoomFirestore.png) 
 
 For Current Online Users
@@ -45,12 +104,13 @@ For Current Online Users
 
 The current users will be saved in the above format. Once a user leaves the chat room the user information will be deleted from the CurrentViewers document. The below screenshot shows the details of the collection and the documents in the Firebase.
 
-# Have to add current users screenshot
+# Have to add current fire base users screenshot
 
-2. ## **ChatRooms**
+4. ## **ChatRooms Screen**
 
 ### `Design`
 
+<img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/ChatApp/ChatRoomMessages.jpeg" width="200" height="395"><br>
 [ChatRoomMessages](../blob/master/ChatApp/ChatRoomMessages.jpeg)
 
 As shown in the above screenshot link, this section is for the users to see the messages, post a message, and see who is currently online and also like a message.
@@ -68,7 +128,8 @@ As shown in the above screenshot link, this section is for the users to see the 
 
 Clicking on the View Users button will display the Current Viewers Activity as shown in the screenshot below.
 
-# Have to upload the current users page activity
+<img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/ChatApp/Current Viewers.jpeg" width="200" height="395"><br>
+[Current Viewers](../blob/master/ChatApp/CurrentViewers.jpeg)
 
 ### `Data Design`
 
@@ -80,6 +141,7 @@ We have used Google Firestore as our Database. The name of our project in the Fi
 
 As mentioned above the messages are stored in the Messages collection with a document ID that comprises userid + messagetime. We have followed this approach because we need to track how many users have liked the message and update the field accordingly. ChatMessageDetails class is used for saving all the details related to the messages. The below screenshot displays the details of the collection and the documents and the fields associated with it.
 
+<img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/ChatApp/MessageDetailsFirestore.png" width="600" height="395"><br>
 [ChatRoomMessagesFirestore](../blob/master/ChatApp/MessageDetailsFirestore.png)
 
 
