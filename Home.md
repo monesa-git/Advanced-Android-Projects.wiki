@@ -3,7 +3,7 @@
 1. ## **ChatRoomList**
 
 ### `Design`
-
+<img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/ChatApp/ChatRoomList.jpeg" width="200" height="395"><br>
 [ChatRooms](../blob/master/ChatApp/ChatRoomList.jpeg)
 
 As shown in the above screenshot link, there is a Create Chat Room Button and a Recycler view for the Chat Room List
