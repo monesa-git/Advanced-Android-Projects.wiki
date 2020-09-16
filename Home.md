@@ -73,8 +73,8 @@ clicking on <img src="https://raw.githubusercontent.com/monesa-git/Advanced-Andr
    - my profile
    - logout
 
-<img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/master/images/side_bar.jpg" width="200" height="380"><br>
-
+<img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/master/images/side_bar.jpg" width="200" height="380"><be>
+> Note: -clicking on logout will log user out of the application and app will start from `Login Screen`.
 3. ## **ChatRoomList Screen**
 
 ### `Design`
