@@ -64,7 +64,7 @@ Clicking on the signup button, the system first validates if there are any dupli
 <img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/master/images/userInfo.PNG" width="700" height="350"><br>
 [UserInfo in Realtime Database](../blob/master/images/userInfo.PNG)
 
-#`*Sidebar*`
+## **Sidebar**
  
 clicking on <img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/master/images/hamburger_menu.PNG" width="20" height="20"> (top left corner) you will see sidebar through which you can navigate to 
 - chatroom (default)
@@ -72,7 +72,7 @@ clicking on <img src="https://raw.githubusercontent.com/monesa-git/Advanced-Andr
 - my profile
 - logout
 
-<img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/master/images/side_bar.jpg" width="200" height="350"><br>
+<img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/master/images/side_bar.jpg" width="200" height="380"><br>
 
 3. ## **ChatRoomList Screen**
 
@@ -179,7 +179,7 @@ As mentioned above the messages are stored in the Messages collection with a doc
 ### `Design`
 
 <img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/7a750b70645f67b97ad3391f717feb3286bbecae/images/Screenshot_20200915-193813_My%20Application.jpg" width="200" height="385">===on clicking edit button===><img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/7a750b70645f67b97ad3391f717feb3286bbecae/images/Screenshot_20200915-193829_My%20Application.jpg" width="200" height="385"><br>
-[Users](../blob/master/images/Screenshot_20200915-193813_My%20Application.jpg)
+[My Profile](../blob/master/images/Screenshot_20200915-193813_My%20Application.jpg)
 
 ### `Implementation`
 - when a user lands on `My Profile` user can see his/her self provided information.
