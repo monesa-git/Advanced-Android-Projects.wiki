@@ -193,3 +193,13 @@ As mentioned above the messages are stored in the Messages collection with a doc
    - profile Image
 - on clicking edit profile the app will update values in `Firebase Realtime Database`.
 - If a user also changes the profile image, the app will get the new bitmap of the profile image and store in `Firebase Storage`. After storing the image the app will get a downloadable URL of that image and add it to the `Firebase Realtime Database`.
+
+7. ## **External Linkse**
+**_Source code_**
+https://github.com/monesa-git/Advanced-Android-Projects/tree/master/ChatApp
+
+**_Youtube Video_**
+https://youtu.be/S1uQER1lLF4
+
+**_User experience Design Link_**
+https://xd.adobe.com/view/b96d9cdf-95eb-4a2f-b4fb-54a85718c986-ec3e/
