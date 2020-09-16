@@ -64,6 +64,15 @@ Clicking on the signup button, the system first validates if there are any dupli
 <img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/master/images/userInfo.PNG" width="700" height="350"><br>
 [UserInfo in Realtime Database](../blob/master/images/userInfo.PNG)
 
+#`*Sidebar*`
+ 
+clicking on <img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/master/images/hamburger_menu.PNG" width="20" height="20"> (top left corner) you will see sidebar through which you can navigate to 
+- chatroom (default)
+- users
+- my profile
+- logout
+
+<img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/master/images/side_bar.jpg" width="200" height="350"><br>
 
 3. ## **ChatRoomList Screen**
 
@@ -112,7 +121,7 @@ For Current Online Users
 
 The current users will be saved in the above format. Once a user leaves the chat room the user information will be deleted from the CurrentViewers document. The below screenshot shows the details of the collection and the documents in the Firebase.
 
-# Have to add current fire base users screenshot
+# Have to add current firebase users screenshot
 
 4. ## **ChatRooms Screen**
 
@@ -152,50 +161,33 @@ As mentioned above the messages are stored in the Messages collection with a doc
 <img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/ChatApp/MessageDetailsFirestore.png" width="600" height="395"><br>
 [ChatRoomMessagesFirestore](../blob/master/ChatApp/MessageDetailsFirestore.png)
 
+
 5. ## **Users**
 
 ### `Design`
 
-<img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/master/images/Screenshot_20200915-193017_My%20Application.jpg" width="200" height="385"><br>
+<img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/master/images/Screenshot_20200915-193017_My%20Application.jpg" width="200" height="385"> ===click on user name===><img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/7a750b70645f67b97ad3391f717feb3286bbecae/images/Screenshot_20200915-193857_My%20Application.jpg" width="200" height="385"><br>
 [Users](../blob/master/images/Screenshot_20200915-193017_My%20Application.jpg)
 
 ### `Implementation`
+- when a user lands on this `Users` page the app get information of every user registered with this app form `Firebase Realtime Database`. After getting the information app loads profile images and user names of users using recycler view in a fragment.
+- on clicking any of the user name app will show information of that user.
 
 
-### `Data Design`
-
-6. ## **User Profile**
-
-### `Design`
-
-<img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/7a750b70645f67b97ad3391f717feb3286bbecae/images/Screenshot_20200915-193857_My%20Application.jpg" width="200" height="385"><br>
-[Users](../blob/master/images/Screenshot_20200915-193857_My%20Application.jpg)
-
-### `Implementation`
-
-
-### `Data Design`
-
-7. ## **My Profile**
+6. ## **My Profile**
 
 ### `Design`
 
-<img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/7a750b70645f67b97ad3391f717feb3286bbecae/images/Screenshot_20200915-193813_My%20Application.jpg" width="200" height="385"><br>
+<img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/7a750b70645f67b97ad3391f717feb3286bbecae/images/Screenshot_20200915-193813_My%20Application.jpg" width="200" height="385"> ===on clicking edit button===><img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/7a750b70645f67b97ad3391f717feb3286bbecae/images/Screenshot_20200915-193829_My%20Application.jpg" width="200" height="385"><br>
 [Users](../blob/master/images/Screenshot_20200915-193813_My%20Application.jpg)
 
 ### `Implementation`
-
-
-### `Data Design`
-
-8. ## **Edit Profile**
-
-### `Design`
-
-<img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/7a750b70645f67b97ad3391f717feb3286bbecae/images/Screenshot_20200915-193829_My%20Application.jpg" width="200" height="385"><br>
-[Users](../blob/master/images/Screenshot_20200915-193829_My%20Application.jpg)
-
-### `Implementation`
-
-
-### `Data Design`
+- when a user lands on `My Profile` user can see his/her self provided information.
+- on clicking edit profile user will have the option to change:
+-- first name
+-- last name
+-- gender
+-- city
+-- profile Image
+- on clicking edit profile the app will update values in `Firebase Realtime Database`.
+- If a user also changes the profile image, the app will get the new bitmap of the profile image and store in `Firebase Storage`. After storing the image the app will get a downloadable URL of that image and add it to the `Firebase Realtime Database`.
