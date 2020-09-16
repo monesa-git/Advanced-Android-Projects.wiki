@@ -61,6 +61,8 @@ Clicking on the signup button, the system first validates if there are any dupli
 - on clicking the signup button app uses `Firebase Authentication` to add a new user with the combination of email-id and password and retrieves `unique id` from it. Now the app gets a bitmap from the user's selected profile image and stores it in `Firebase Storage` with the path as /Image/`unique id`. We choose this formate to name to give each user's profile image a unique and personal name. Afterward, the app retrieves downloadable URL of the stored user profile image, which is then bundled with the user's other information. At last, the app set `unique id` as a key and value as the user's information bundle in the `Firebase Realtime Database`.
 > Note:- user password and image are not stored in the `Firebase Realtime Database`.
   
+<img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/master/images/userInfo.PNG" width="700" height="350"><br>
+[UserInfo in Realtime Database](../blob/master/images/userInfo.PNG)
 
 
 3. ## **ChatRoomList Screen**
@@ -150,5 +152,50 @@ As mentioned above the messages are stored in the Messages collection with a doc
 <img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/ChatApp/MessageDetailsFirestore.png" width="600" height="395"><br>
 [ChatRoomMessagesFirestore](../blob/master/ChatApp/MessageDetailsFirestore.png)
 
+5. ## **Users**
+
+### `Design`
+
+<img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/master/images/Screenshot_20200915-193017_My%20Application.jpg" width="200" height="385"><br>
+[Users](../blob/master/images/Screenshot_20200915-193017_My%20Application.jpg)
+
+### `Implementation`
 
 
+### `Data Design`
+
+6. ## **User Profile**
+
+### `Design`
+
+<img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/7a750b70645f67b97ad3391f717feb3286bbecae/images/Screenshot_20200915-193857_My%20Application.jpg" width="200" height="385"><br>
+[Users](../blob/master/images/Screenshot_20200915-193857_My%20Application.jpg)
+
+### `Implementation`
+
+
+### `Data Design`
+
+7. ## **My Profile**
+
+### `Design`
+
+<img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/7a750b70645f67b97ad3391f717feb3286bbecae/images/Screenshot_20200915-193813_My%20Application.jpg" width="200" height="385"><br>
+[Users](../blob/master/images/Screenshot_20200915-193813_My%20Application.jpg)
+
+### `Implementation`
+
+
+### `Data Design`
+
+8. ## **Edit Profile**
+
+### `Design`
+
+<img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/7a750b70645f67b97ad3391f717feb3286bbecae/images/Screenshot_20200915-193829_My%20Application.jpg" width="200" height="385"><br>
+[Users](../blob/master/images/Screenshot_20200915-193829_My%20Application.jpg)
+
+### `Implementation`
+
+
+### `Data Design`
