@@ -66,12 +66,12 @@ Clicking on the signup button, the system first validates if there are any dupli
 
 ## **Sidebar Activity**
 - After signing-in or signing-up app will land on this page.
-- this page consist of 4 fragment container, the app will have 4 fragments in this container one at a time.
+- This activity consists of 4 fragment container, the app will have 4 fragments in this container one at a time.
 clicking on <img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/master/images/hamburger_menu.PNG" width="20" height="20"> (top left corner) you will see sidebar containing all four fragment name, clicking on which user can navigate to 
-- chatroom (default loaded fragment in the sidebar)
-- users
-- my profile
-- logout
+ - chatroom (default loaded fragment in the sidebar)
+ - users
+ - my profile
+ - logout
 
 <img src="https://raw.githubusercontent.com/monesa-git/Advanced-Android-Projects/master/images/side_bar.jpg" width="200" height="380"><br>
 
