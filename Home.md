@@ -101,7 +101,7 @@ Displays the list of chatrooms available in the recycler view.
 > * A logged-in user can see the list of the current chatrooms in the system in the recycler view. 
 > * A user can able to join a chat room from this screen.
 > * A user can also create a new chatroom by clicking on the Create New Chat Room Button.
-> * When the user clicks on the chat room, it means that the user is online in that chatroom and the list of online users are displayed when the view users in the message activity are clicked.
+> * When the user clicks on the chat room, it means that the user is online in that chatroom and the list of online users are displayed in the chatroom screen.
 
 ### `Data Design`
 
@@ -123,14 +123,12 @@ For Current Online Users
 
 The current users will be saved in the above format. Once a user leaves the chat room the user information will be deleted from the CurrentViewers document. The below screenshot shows the details of the collection and the documents in the Firebase.
 
-# Have to add current firebase users screenshot
-
 4. ## **ChatRooms Screen**
 
 ### `Design`
 
-<img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/ChatApp/ChatRoomMessages.jpeg" width="200" height="395"><br>
-[ChatRoomMessages](../blob/master/ChatApp/ChatRoomMessages.jpeg)
+<img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/images/Cu.jpeg" width="200" height="395"><br>
+[ChatRoomMessages](../blob/master/images/Cu.jpeg)
 
 As shown in the above screenshot link, this section is for the users to see the messages, post a message, and see who is currently online and also like a message.
 
@@ -143,12 +141,10 @@ As shown in the above screenshot link, this section is for the users to see the 
 > * The user can view how many people have liked the message.
 > * The user can post a new message
 > * The user can delete a message if it was posted by the user
-> * The user can view a list of online users in that chatroom by clicking on View Users Button
+> * The user can view a list of online users in that chatroom as shown in the image below.
 
-Clicking on the View Users button will display the Current Viewers Activity as shown in the screenshot below.
-
-<img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/ChatApp/Current Viewers.jpeg" width="200" height="395"><br>
-[Current Viewers](../blob/master/ChatApp/CurrentViewers.jpeg)
+<img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/images/Cu.jpeg" width="200" height="395"><br>
+[Current Viewers](../blob/master/images/Cu.jpeg)
 
 ### `Data Design`
 
@@ -199,7 +195,7 @@ As mentioned above the messages are stored in the Messages collection with a doc
 https://github.com/monesa-git/Advanced-Android-Projects/tree/master/ChatApp
 
 **_Youtube Video_**
-https://youtu.be/S1uQER1lLF4
+https://youtu.be/5qNh-Ms-AqI
 
 **_User experience Design Link_**
-https://xd.adobe.com/view/b96d9cdf-95eb-4a2f-b4fb-54a85718c986-ec3e/
+https://xd.adobe.com/view/241d0e96-73fb-42da-9b98-be81c5b8c99f-714e/
